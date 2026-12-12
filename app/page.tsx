@@ -22,7 +22,7 @@ export default function Home() {
       <div className="studio-wrap studio-hero">
         <div className="studio-hero-copy">
           <p className="studio-kicker"><i/> CAPE TOWN · AI PROJECT DELIVERY</p>
-          <h1>Build AI into the way <span>you work.</span></h1>
+          <h1>Build AI into the way{" "}<span>you work.</span></h1>
           <p className="studio-lead">Vorexa designs and delivers AI-enabled operations for organisations managing projects, budgets, teams and multiple sites. We connect the tools you already use and build what’s missing.</p>
           <div className="studio-actions"><StudioLink href="/contact" solid>Discuss a project</StudioLink><StudioLink href="/work">See our work in practice</StudioLink></div>
         </div>
