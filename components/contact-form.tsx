@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent } from "react";
 
 import { ENQUIRY_TYPES } from "@/content/enquiries";
+import { contactEmail } from "@/content/products";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 type Status = "idle" | "submitting" | "success" | "error";
@@ -19,6 +20,12 @@ export default function ContactForm() {
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<Status>("idle");
   const [statusMessage, setStatusMessage] = useState("");
+  const [reference, setReference] = useState("");
+  const [copied, setCopied] = useState(false);
+  const active = useRef(false);
+  const submission = useRef<{ signature: string; id: string } | null>(null);
+  const fallbackMessage = [`Name: ${name}`, `Email: ${email}`, `Company: ${company || "Not provided"}`, `Enquiry type: ${enquiryType}`, "", message].join("\r\n");
+  const emailLink = `mailto:${contactEmail}?subject=${encodeURIComponent(`Vorexa enquiry: ${enquiryType}`)}&body=${encodeURIComponent(fallbackMessage)}`;
 
   function validate(): Errors {
     const next: Errors = {};
@@ -30,29 +37,40 @@ export default function ContactForm() {
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+    if (active.current) return;
     const nextErrors = validate();
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
+    active.current = true;
     setStatus("submitting");
     setStatusMessage("");
+    setReference("");
+    setCopied(false);
 
     try {
+      const input = { name, email, company, enquiryType, message };
+      const signature = JSON.stringify(input);
+      if (submission.current?.signature !== signature) {
+        submission.current = { signature, id: crypto.randomUUID() };
+      }
       const res = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, company, enquiryType, message }),
+        body: JSON.stringify({ ...input, submissionId: submission.current.id }),
       });
       const data = await res.json();
 
-      if (!res.ok) {
+      if (!res.ok || data.ok !== true) {
         setStatus("error");
-        setStatusMessage(data.error || "Something went wrong. Please try again.");
+        setStatusMessage(data.error || "The form could not confirm delivery.");
+        if (typeof data.reference === "string") setReference(data.reference);
         return;
       }
 
       setStatus("success");
-      setStatusMessage("Message sent. We'll be in touch shortly.");
+      setStatusMessage("Your enquiry was submitted.");
+      submission.current = null;
       setName("");
       setEmail("");
       setCompany("");
@@ -60,7 +78,9 @@ export default function ContactForm() {
       setMessage("");
     } catch {
       setStatus("error");
-      setStatusMessage("Something went wrong. Please try again.");
+      setStatusMessage("The form could not confirm delivery. Your message is still here.");
+    } finally {
+      active.current = false;
     }
   }
 
@@ -71,6 +91,7 @@ export default function ContactForm() {
           Name <span aria-hidden="true">*</span>
         </label>
         <input
+          maxLength={120}
           id="name"
           name="name"
           type="text"
@@ -93,6 +114,7 @@ export default function ContactForm() {
           Email <span aria-hidden="true">*</span>
         </label>
         <input
+          maxLength={254}
           id="email"
           name="email"
           type="email"
@@ -115,6 +137,7 @@ export default function ContactForm() {
           Company
         </label>
         <input
+          maxLength={160}
           id="company"
           name="company"
           type="text"
@@ -149,6 +172,7 @@ export default function ContactForm() {
           Message <span aria-hidden="true">*</span>
         </label>
         <textarea
+          maxLength={4000}
           id="message"
           name="message"
           rows={5}
@@ -176,6 +200,14 @@ export default function ContactForm() {
       <p aria-live="polite" className="text-[15px] text-white">
         {status === "success" || status === "error" ? statusMessage : ""}
       </p>
+      {status === "error" && <div className="flex flex-wrap items-center gap-3 text-sm">
+        <a className="vx-legal-link" href={emailLink.length <= 1800 ? emailLink : `mailto:${contactEmail}`}>Email us directly</a>
+        <button type="button" className="vx-legal-link" onClick={async () => {
+          try { await navigator.clipboard.writeText(fallbackMessage); setCopied(true); }
+          catch { setStatusMessage("Select and copy your message from the form, or email us directly."); }
+        }}>{copied ? "Enquiry copied" : "Copy enquiry"}</button>
+        {reference && <small>Reference: {reference}</small>}
+      </div>}
     </form>
   );
 }
