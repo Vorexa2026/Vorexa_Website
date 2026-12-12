@@ -213,3 +213,42 @@
 .studio-hero h1{letter-spacing:-.027em;word-spacing:.055em;line-height:1.045;text-wrap:balance;margin:17px 0 21px}
 .studio-hero h1 span{white-space:nowrap}
 @media(max-width:770px){.studio-hero{min-height:0;padding-block:44px 48px;gap:30px}}
+
+/* Shared page rhythm. The Studio profile and portrait retain their original placement. */
+:root{
+  --vx-section-space:clamp(36px,5vw,64px);
+  --vx-content-space:clamp(22px,3.2vw,36px);
+  --vx-card-space:14px;
+  --vx-heading-space:12px;
+}
+.studio-block.vx-home-band{padding-block:var(--vx-section-space)}
+.vx-home-band>.studio-kicker,.studio-inline>.studio-kicker{padding-top:0}
+.studio-screen:not(.vx-studio-profile){padding-block:var(--vx-section-space)}
+.studio-screen:not(.vx-studio-profile) .studio-page-intro{margin-bottom:var(--vx-content-space);padding-bottom:var(--vx-content-space)}
+.studio-screen:not(.vx-studio-profile) .studio-page-intro h1,
+.studio-block h2,.studio-aside h2,.studio-list h2,.vx-legal h1{
+  letter-spacing:-.027em;
+  word-spacing:.055em;
+  text-wrap:balance;
+}
+.studio-screen:not(.vx-studio-profile) .studio-page-intro h1,
+.vx-legal h1{margin-block:var(--vx-heading-space) 18px}
+.studio-block.studio-inline{
+  display:block;
+  margin-top:var(--vx-content-space);
+  padding-block:var(--vx-content-space) 0;
+}
+.studio-block.studio-inline h2{margin-top:var(--vx-heading-space)}
+.studio-block.vx-home-band .studio-cards,
+.studio-block.studio-inline .studio-cards{margin:24px 0 12px;gap:var(--vx-card-space)}
+.vx-proof-grid{gap:var(--vx-card-space)}
+.vx-lab-section{margin-top:var(--vx-content-space);padding-top:var(--vx-content-space)}
+.studio-work-grid,.studio-contact{gap:var(--vx-content-space)}
+.studio-aside{padding-block:0}
+.studio-list article{padding-block:clamp(16px,2.5vw,24px)}
+.studio-bottom-action,.studio-entry-links{margin-top:var(--vx-content-space)}
+.vx-legal-sections{display:grid;gap:var(--vx-content-space);margin-top:var(--vx-content-space)}
+.vx-legal-section{margin:0}
+.vx-legal-intro{margin-block:var(--vx-content-space)}
+.vx-auth-card,.studio-contact-form{padding:clamp(18px,2.5vw,28px)}
+@media(max-width:770px){.studio-contact .studio-page-intro{margin-bottom:var(--vx-content-space)}}
