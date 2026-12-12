@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function About() {
-  return <div className="studio-surface"><div className="studio-wrap studio-screen">
+  return <div className="studio-surface"><div className="studio-wrap studio-screen vx-studio-profile">
     <StudioIntro index="THE STUDIO / CAPE TOWN" title="AI built from operating experience." description="Vorexa grew out of commercial property operations, where budgets, contractors, tenant commitments and live trading still have to be managed while a project is under way." />
     <section className="vx-founder" aria-labelledby="founder-name">
       <figure>

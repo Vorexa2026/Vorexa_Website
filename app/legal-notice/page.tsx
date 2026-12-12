@@ -49,7 +49,7 @@ export default function LegalNoticePage() {
         </Row>
       </div>
 
-      <div className="mt-14 flex flex-col gap-10 border-t border-white/10 pt-12">
+      <div className="vx-legal-sections vx-legal-notice-sections">
         <LegalSection heading="Responsibility for content">
           <p>
             Vorexa (Pty) Ltd is responsible for the content published on this website. Content is

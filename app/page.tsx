@@ -46,7 +46,7 @@ export default function Home() {
     <section className="studio-dark-band"><div className="studio-wrap studio-block vx-home-band vx-investment-band">
       <div><p className="studio-kicker">PROJECT DELIVERY</p><h2>Make the investment accountable.</h2><p className="studio-lead">A clear business brief, a costed build and a system your team can run. You know what you’re approving, what’s changed and how we’ll judge whether it works.</p><div className="studio-cards vx-delivery-row">{phases.map((p) => <article key={p.title}><h3>{p.title}</h3><p>{p.text}</p></article>)}</div><StudioLink href="/approach">See how we deliver</StudioLink></div>
     </div></section>
-    <section className="studio-wrap studio-block">
+    <section className="studio-wrap studio-block vx-home-band">
       <p className="studio-kicker">THE STUDIO</p>
       <div><h2>Built by someone who runs the work.</h2><p className="studio-lead">Founder Mornay Walters brings experience in budgets, lease negotiations and redevelopment in trading centres. He builds around the decisions teams actually face, from the morning briefing to the final sign-off.</p><StudioLink href="/about">Meet Mornay</StudioLink></div>
     </section>

@@ -20,7 +20,7 @@ export default function SecurityPage() {
         </p>
       }
     >
-      <div className="flex flex-col gap-10">
+      <div className="vx-legal-sections">
         <LegalSection heading="Hosting">
           <p>
             This website is hosted on Vercel&rsquo;s global edge network and served exclusively over

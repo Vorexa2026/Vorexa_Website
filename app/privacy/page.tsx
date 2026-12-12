@@ -111,7 +111,7 @@ export default function PrivacyPage() {
         </p>
       }
     >
-      <div className="flex flex-col gap-10">
+      <div className="vx-legal-sections">
         {sections.map((section) => (
           <LegalSection key={section.heading} heading={section.heading}>
             {section.body}
