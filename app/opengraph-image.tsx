@@ -3,9 +3,9 @@ export const alt="Vorexa | AI project delivery studio";
 export const size={width:1200,height:630};
 export const contentType="image/png";
 export default function Image() {
- return new ImageResponse(<div style={{height:"100%",width:"100%",background:"linear-gradient(140deg,#090e1a,#171342)",color:"#f3f5ff",display:"flex",flexDirection:"column",justifyContent:"space-between",padding:"60px 70px"}}>
-   <div style={{display:"flex",justifyContent:"space-between",width:"100%",borderBottom:"1px solid #4c4c70",paddingBottom:22}}><div style={{display:"flex",fontSize:32,fontWeight:700}}>VOREXA</div><div style={{display:"flex",fontSize:21,color:"#83ebff"}}>CAPE TOWN / AI PROJECT DELIVERY</div></div>
+ return new ImageResponse(<div style={{height:"100%",width:"100%",background:"linear-gradient(140deg,#0b131e,#143b82)",color:"#f4f8fc",display:"flex",flexDirection:"column",justifyContent:"space-between",padding:"60px 70px"}}>
+   <div style={{display:"flex",justifyContent:"space-between",width:"100%",borderBottom:"1px solid #687b94",paddingBottom:22}}><div style={{display:"flex",fontSize:32,fontWeight:700}}>VOREXA</div><div style={{display:"flex",fontSize:21,color:"#18d5ff"}}>CAPE TOWN / AI PROJECT DELIVERY</div></div>
    <div style={{display:"flex",fontSize:91,fontWeight:700,lineHeight:1.04,letterSpacing:-4,maxWidth:880}}>AI for the work that has to get done.</div>
-   <div style={{display:"flex",fontSize:27,color:"#b9b2ff"}}>Custom workflows for property and operations teams.</div>
+   <div style={{display:"flex",fontSize:27,color:"#9fb0c7"}}>Custom workflows for property and operations teams.</div>
  </div>,size);
 }
