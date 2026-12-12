@@ -29,7 +29,7 @@ export default function Home() {
         <DecisionLab />
       </div>
     </section>
-    <section className="studio-wrap studio-block vx-capability-band">
+    <section className="studio-wrap studio-block vx-home-band vx-capability-band">
       <div>
         <p className="studio-kicker">CAPABILITIES</p>
         <h2>From scattered updates to work you can manage.</h2>
@@ -43,9 +43,8 @@ export default function Home() {
         <StudioLink href="/capabilities">Explore our capabilities</StudioLink>
       </div>
     </section>
-    <section className="studio-dark-band"><div className="studio-wrap studio-block">
-      <p className="studio-kicker">PROJECT DELIVERY</p>
-      <div><h2>Make the investment accountable.</h2><p className="studio-lead">A clear business brief, a costed build and a system your team can run. You know what you’re approving, what’s changed and how we’ll judge whether it works.</p><div className="studio-cards">{phases.map((p) => <article key={p.title}><h3>{p.title}</h3><p>{p.text}</p></article>)}</div><StudioLink href="/approach">See how we deliver</StudioLink></div>
+    <section className="studio-dark-band"><div className="studio-wrap studio-block vx-home-band vx-investment-band">
+      <div><p className="studio-kicker">PROJECT DELIVERY</p><h2>Make the investment accountable.</h2><p className="studio-lead">A clear business brief, a costed build and a system your team can run. You know what you’re approving, what’s changed and how we’ll judge whether it works.</p><div className="studio-cards vx-delivery-row">{phases.map((p) => <article key={p.title}><h3>{p.title}</h3><p>{p.text}</p></article>)}</div><StudioLink href="/approach">See how we deliver</StudioLink></div>
     </div></section>
     <section className="studio-wrap studio-block">
       <p className="studio-kicker">THE STUDIO</p>
