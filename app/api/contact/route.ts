@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { Resend } from "resend";
 import { contactEmail } from "@/content/products";
 
-const ENQUIRY_TYPES = ["Product", "Partnership", "Investor", "Other"] as const;
+import { ENQUIRY_TYPES } from "@/content/enquiries";
 
 export async function POST(request: Request) {
   let body: unknown;
