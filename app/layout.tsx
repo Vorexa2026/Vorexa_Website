@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Inter } from "next/font/google";
+import "@fontsource-variable/space-grotesk";
+import "@fontsource-variable/inter";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import Header from "@/components/header";
@@ -7,24 +8,11 @@ import Footer from "@/components/footer";
 import JsonLd from "@/components/json-ld";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
+import "./studio.css";
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-  variable: "--font-space-grotesk",
-  display: "swap",
-});
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const title = "Vorexa | Operational intelligence, built into systems.";
+const title = "Vorexa | AI project delivery studio";
 const description =
-  "Vorexa is an independent South African technology company that designs focused operating systems from real operational problems. Vorexa Atlas and Vorexa Core are in production.";
+  "Vorexa scopes, designs and delivers AI-assisted workflows and internal software for commercial property and operations teams.";
 
 // NOTE: SITE_URL (lib/site.ts) currently falls back to a placeholder domain —
 // update the SITE_URL env var once the production domain is confirmed (see
@@ -38,19 +26,19 @@ export const metadata: Metadata = {
   },
   description,
   icons: {
-    icon: "/icon.png",
+    icon: "/brand/studio-mark.svg",
   },
   openGraph: {
     title,
     description,
-    images: ["/brand/vorexa-og.png"],
+    images: ["/opengraph-image"],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
-    images: ["/brand/vorexa-og.png"],
+    images: ["/opengraph-image"],
   },
 };
 
@@ -62,7 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${spaceGrotesk.variable} ${inter.variable} overflow-x-hidden bg-offwhite font-body text-charcoal antialiased`}
+        className="overflow-x-hidden bg-offwhite font-body text-charcoal antialiased"
       >
         <JsonLd
           data={{
@@ -72,7 +60,7 @@ export default function RootLayout({
                 "@type": "Organization",
                 name: "Vorexa",
                 url: SITE_URL,
-                logo: `${SITE_URL}/brand/vorexa-icon.png`,
+                logo: `${SITE_URL}/brand/studio-mark.svg`,
               },
               {
                 "@type": "WebSite",

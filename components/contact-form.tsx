@@ -2,12 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 
-const ENQUIRY_TYPES = [
-  "Product access",
-  "Partnership / Business",
-  "Privacy / Data request",
-  "Other",
-] as const;
+import { ENQUIRY_TYPES } from "@/content/enquiries";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 type Status = "idle" | "submitting" | "success" | "error";
@@ -20,7 +15,7 @@ export default function ContactForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [company, setCompany] = useState("");
-  const [enquiryType, setEnquiryType] = useState<(typeof ENQUIRY_TYPES)[number]>("Product access");
+  const [enquiryType, setEnquiryType] = useState<(typeof ENQUIRY_TYPES)[number]>("Workflow Blueprint");
   const [message, setMessage] = useState("");
   const [errors, setErrors] = useState<Errors>({});
   const [status, setStatus] = useState<Status>("idle");
@@ -62,7 +57,7 @@ export default function ContactForm() {
       setName("");
       setEmail("");
       setCompany("");
-      setEnquiryType("Product access");
+      setEnquiryType("Workflow Blueprint");
       setMessage("");
     } catch {
       setStatus("error");
