@@ -12,7 +12,7 @@ import "./studio.css";
 
 const title = "Vorexa | AI project delivery studio";
 const description =
-  "Vorexa leads AI projects, builds internal tools and trains the teams who use them, drawing on hands-on property and operations experience.";
+  "Vorexa designs and delivers AI-enabled operations for organisations managing projects, budgets, teams and multiple sites.";
 
 // NOTE: SITE_URL (lib/site.ts) currently falls back to a placeholder domain —
 // update the SITE_URL env var once the production domain is confirmed (see

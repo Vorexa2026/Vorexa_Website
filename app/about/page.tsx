@@ -13,13 +13,13 @@ export default function About() {
     <StudioIntro index="THE STUDIO / CAPE TOWN" title="AI built from operating experience." description="Vorexa grew out of commercial property operations, where budgets, contractors, tenant commitments and live trading still have to be managed while a project is under way." />
     <section className="vx-founder" aria-labelledby="founder-name">
       <figure>
-        <Image src="/brand/people/mornay-walters-founder.webp" alt="Mornay Walters on the Cape Town waterfront" width={1160} height={900} sizes="(max-width: 770px) 90vw, 36vw" />
+        <Image src="/brand/people/mornay-walters-wide.webp" alt="Mornay Walters on the Cape Town waterfront" width={1600} height={900} sizes="(max-width: 770px) 94vw, 52vw" />
         <figcaption>Mornay Walters · Founder, Cape Town</figcaption>
       </figure>
       <div>
         <p className="studio-kicker">FOUNDER / PROJECT DELIVERY</p>
         <h2 id="founder-name">Mornay Walters</h2>
-        <p>I work in commercial property. My day can move from a lease negotiation to a budget review to a contractor trying to finish a job in a trading centre. I started building AI workflows because I wanted decisions and follow-ups to survive that handover, without relying on one person’s inbox or memory.</p>
+        <p>I work in commercial property. My day can move from a lease negotiation to a budget review to a contractor trying to finish a job in a trading centre. I started building AI workflows so a decision made in a meeting could reach the person doing the work, and so a commitments register could show where a budget or deadline was at risk.</p>
         <p>I work the same way with a team learning AI: start with a real task, show what a useful answer looks like, and practise what to do when the information is incomplete. Sometimes the right build is a workbook and a good review routine. Sometimes it’s an integrated system.</p>
         <StudioLink href="/work">See examples from our work</StudioLink>
       </div>
