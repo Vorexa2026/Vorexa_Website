@@ -281,3 +281,19 @@
   .studio-header-inner{display:grid;grid-template-columns:1fr auto 1fr}
   .studio-header-inner>.studio-brand{justify-self:start}
 }
+
+.vx-report-demo { scroll-margin-top: 6rem; }
+.vx-report-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin-top: 1.5rem; align-items: start; }
+.vx-report-card { background: #131f30; color: #f4f8fc; border: 1px solid #253750; border-radius: 1rem; padding: clamp(1rem, 3vw, 1.75rem); min-width: 0; }
+.vx-report-card h3 { margin: .3rem 0; font-size: 1.2rem; color: #f4f8fc; }
+.vx-report-card p { margin: .6rem 0; }
+.vx-report-card audio { display: block; max-width: 100%; width: 100%; margin: 1rem 0; }
+.vx-report-card summary { cursor: pointer; color: #92edff; font-weight: 600; }
+.vx-report-status { color: #a4f5e6; font-weight: 650; }
+.vx-report-finding { border-top: 1px solid #354961; margin-top: 1rem; padding-top: .65rem; }
+.vx-report-disclosure, .vx-report-location { color: #bac8d9; font-size: .9rem; }
+.vx-report-buttons { display: flex; gap: .6rem; flex-wrap: wrap; }
+.vx-report-action { min-height: 44px; font: inherit; font-weight: 700; margin-top: .5rem; padding: .55rem .9rem; background: #92edff; color: #0b131e; border: 1px solid #92edff; border-radius: .5rem; cursor: pointer; }
+.vx-report-secondary { color: #f4f8fc; background: transparent; border-color: #68819d; }
+.vx-report-card :focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+@media (max-width: 770px) { .vx-report-grid { grid-template-columns: minmax(0, 1fr); } }

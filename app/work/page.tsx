@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import SiteReportDemo from "@/components/site-report-demo";
 import DecisionLab from "@/components/decision-lab";
 import { StudioIntro, StudioLink } from "@/components/studio";
 import { experience } from "@/content/delivery";
@@ -32,8 +33,9 @@ export default function Page() {
         </figure>
       </div>
       <p className="vx-case-note">Screenshots from the Vorexa walkthrough use fictional data. They illustrate the workflow, not client records or measured results.</p>
-      <StudioLink href="#workflow-lab">Try the walkthrough</StudioLink>
+      <StudioLink href="#voice-to-site-report">Try voice note to report</StudioLink>
     </section>
+    <SiteReportDemo />
     <section className="vx-proof-grid" aria-label="Examples from Vorexa’s work">
       {experience.map((entry) => <article key={entry.title}>
         <p className="studio-kicker">{entry.status}</p>
