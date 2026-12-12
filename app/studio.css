@@ -252,3 +252,32 @@
 .vx-legal-intro{margin-block:var(--vx-content-space)}
 .vx-auth-card,.studio-contact-form{padding:clamp(18px,2.5vw,28px)}
 @media(max-width:770px){.studio-contact .studio-page-intro{margin-bottom:var(--vx-content-space)}}
+
+/* Evidence and sponsor deliverables, within the existing site navigation. */
+.studio-block.vx-case-feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:var(--vx-content-space);align-items:end;border-top:1px solid var(--vx-line)}
+.vx-case-feature h2,.vx-case-study h2{max-width:21ch}
+.vx-case-feature-meta{display:grid;gap:12px;background:var(--vx-panel);padding:22px;border:1px solid var(--vx-line);border-radius:14px;color:var(--vx-mist);font-size:14px;line-height:1.55}
+.vx-case-feature-meta strong{color:var(--vx-ice);display:block}
+.vx-case-study{scroll-margin-top:24px;padding-bottom:var(--vx-section-space)}
+.vx-case-study h2{font-family:var(--font-vorexa-display);font-size:clamp(33px,4.5vw,60px);line-height:1.08;font-weight:700;letter-spacing:-.025em;margin:12px 0 16px}
+.vx-case-records,.vx-case-shots,.vx-blueprint-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--vx-card-space);margin:24px 0 16px}
+.vx-case-records>div,.vx-blueprint-items>div{border-top:1px solid var(--vx-line);padding-top:12px}
+.vx-case-records h3,.vx-blueprint-items dt{font-size:17px;font-weight:700;margin-bottom:5px}
+.vx-case-records p,.vx-blueprint-items dd{font-size:15px;color:var(--vx-mist);line-height:1.6}
+.vx-case-shots figure{min-width:0}
+.vx-case-image{position:relative;aspect-ratio:1.365;overflow:hidden;border:1px solid var(--vx-line);border-radius:14px;background:var(--vx-panel)}
+.vx-case-image img{object-fit:contain}
+.vx-case-shots figcaption,.vx-case-note,.vx-direct-enquiry{color:var(--vx-mist);font-size:14px;line-height:1.6}
+.vx-case-shots figcaption{padding-top:8px}
+.vx-case-note{margin:12px 0 8px}
+.vx-blueprint{padding-bottom:var(--vx-content-space)!important}
+.vx-delivery-phases{margin-top:var(--vx-content-space)}
+.vx-direct-enquiry{border-top:1px solid var(--vx-line);margin-top:10px;padding-top:12px}
+@media(max-width:770px){.studio-block.vx-case-feature,.vx-case-shots{grid-template-columns:1fr}}
+@media(max-width:520px){.vx-case-records,.vx-blueprint-items{grid-template-columns:1fr}}
+.vx-contact-heading{font-family:var(--font-vorexa-display);font-size:clamp(24px,3vw,32px);font-weight:700;line-height:1.15;margin:10px 0 14px}
+.studio-contact-form:has(.vx-contact-heading)>p:not(.studio-kicker){color:var(--vx-mist);font-size:15px;line-height:1.6}
+@media(min-width:771px){
+  .studio-header-inner{display:grid;grid-template-columns:1fr auto 1fr}
+  .studio-header-inner>.studio-brand{justify-self:start}
+}

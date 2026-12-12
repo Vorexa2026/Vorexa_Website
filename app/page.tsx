@@ -24,7 +24,7 @@ export default function Home() {
           <p className="studio-kicker"><i/> CAPE TOWN · AI PROJECT DELIVERY</p>
           <h1>Build AI into the way{" "}<span>you work.</span></h1>
           <p className="studio-lead">Vorexa designs and delivers AI-enabled operations for organisations managing projects, budgets, teams and multiple sites. We connect the tools you already use and build what’s missing.</p>
-          <div className="studio-actions"><StudioLink href="/contact" solid>Discuss a project</StudioLink><StudioLink href="/work">See our work in practice</StudioLink></div>
+          <div className="studio-actions"><StudioLink href="/contact" solid>Discuss a project</StudioLink><StudioLink href="/work#multi-site-workflow">See our work in practice</StudioLink></div>
         </div>
         <DecisionLab />
       </div>
@@ -41,6 +41,19 @@ export default function Home() {
           </article>)}
         </div>
         <StudioLink href="/capabilities">Explore our capabilities</StudioLink>
+      </div>
+    </section>
+    <section className="studio-wrap studio-block vx-home-band vx-case-feature" aria-labelledby="featured-case">
+      <div>
+        <p className="studio-kicker">FEATURED WORK / COMMERCIAL PROPERTY</p>
+        <h2 id="featured-case">From site issue to signed-off action.</h2>
+        <p className="studio-lead">See how a multi-site operations workflow turns a field note into a reviewable action. An owner is confirmed before work proceeds, and the item stays open until someone checks the evidence.</p>
+        <StudioLink href="/work#multi-site-workflow">See the case and screenshots</StudioLink>
+      </div>
+      <div className="vx-case-feature-meta">
+        <p><strong>For</strong> Property, facilities and operations teams</p>
+        <p><strong>Designed around</strong> Ownership, approvals and evidence</p>
+        <p><strong>Shown with</strong> Fictional data in the Vorexa walkthrough</p>
       </div>
     </section>
     <section className="studio-dark-band"><div className="studio-wrap studio-block vx-home-band vx-investment-band">

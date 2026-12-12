@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import DecisionLab from "@/components/decision-lab";
 import { StudioIntro, StudioLink } from "@/components/studio";
 import { experience } from "@/content/delivery";
@@ -12,6 +13,27 @@ export const metadata: Metadata = {
 export default function Page() {
   return <div className="studio-surface"><div className="studio-wrap studio-screen">
     <StudioIntro index="WORK" title="The systems behind the work." description="We use these workflows in our own work, from meeting follow-through and budget tracking to site operations and content delivery." />
+    <section id="multi-site-workflow" className="vx-case-study" aria-labelledby="multi-site-title">
+      <p className="studio-kicker">FEATURED WORK / INTERNAL MULTI-SITE OPERATIONS</p>
+      <h2 id="multi-site-title">From site issue to signed-off action.</h2>
+      <p className="studio-lead">Across a property portfolio, decisions get buried in inspections, meeting notes and email. Mornay led the design of an internal workflow to turn those records into a worklist a manager can review.</p>
+      <div className="vx-case-records">
+        <div><h3>What changed</h3><p>Site observations and meeting decisions can follow one track: record the source, assign an owner and deadline, and keep unresolved items visible for the next management brief.</p></div>
+        <div><h3>What people still decide</h3><p>AI helps structure the note. A manager confirms the assignment, checks whether evidence is good enough and signs off the work. Missing information doesn’t become a completion.</p></div>
+      </div>
+      <div className="vx-case-shots" aria-label="Vorexa walkthrough screenshots">
+        <figure>
+          <div className="vx-case-image"><Image src="/brand/cases/multi-site-start.webp" alt="The Vorexa walkthrough recording a site inspection for a fictional property before an owner is assigned" fill sizes="(max-width: 770px) 94vw, 48vw" /></div>
+          <figcaption>Record the issue and keep the source visible.</figcaption>
+        </figure>
+        <figure>
+          <div className="vx-case-image"><Image src="/brand/cases/multi-site-verify.webp" alt="The Vorexa walkthrough showing the issue is ready for human sign-off after evidence was attached" fill sizes="(max-width: 770px) 94vw, 48vw" /></div>
+          <figcaption>Evidence moves the item to review. It doesn’t close it automatically.</figcaption>
+        </figure>
+      </div>
+      <p className="vx-case-note">Screenshots from the Vorexa walkthrough use fictional data. They illustrate the workflow, not client records or measured results.</p>
+      <StudioLink href="#workflow-lab">Try the walkthrough</StudioLink>
+    </section>
     <section className="vx-proof-grid" aria-label="Examples from Vorexa’s work">
       {experience.map((entry) => <article key={entry.title}>
         <p className="studio-kicker">{entry.status}</p>
