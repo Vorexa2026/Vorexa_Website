@@ -10,11 +10,11 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return <div className="studio-surface"><div className="studio-wrap studio-screen">
-    <StudioIntro index="03 / PROJECT DELIVERY" title="Know what done looks like." description="A sponsor should always know what is being delivered, what changed, who decides and what evidence is needed to approve the next stage. That applies to a limited pilot and to a programme with several teams or suppliers." />
-    <div className="studio-list">{phases.map((p,i) => <article key={p.title}><span className="studio-kicker">{"0" + (i + 1)}</span><div><h2>{p.title}</h2><p>{p.text}</p></div><p><strong>Decision gate</strong><br/>{["Fund the pilot, revise the scope or stop.", "Accept the evidence and decide whether to roll out.", "Approve go-live and take ownership."][i]}</p></article>)}</div>
+    <StudioIntro index="PROJECT DELIVERY" title="Know what you’re approving." description="Start with the business decision. Agree what will improve, what you’re willing to invest and how the work will be accepted. We manage delivery across the people, systems and suppliers involved." />
+    <div className="studio-list">{phases.map((p,i) => <article key={p.title}><div><h2>{p.title}</h2><p>{p.text}</p></div><p><strong>Decision gate</strong><br/>{["Approve the scope and cost, revise them or stop.", "Review the evidence against agreed measures before rollout.", "Approve go-live and take ownership."][i]}</p></article>)}</div>
     <section className="studio-block studio-inline">
       <p className="studio-kicker">SPONSOR OVERSIGHT</p>
-      <div><h2>What we manage on a larger brief.</h2>
+      <div><h2>What the sponsor sees.</h2>
         <div className="studio-cards">{sponsorControls.map((control) => <article key={control.title}><h3>{control.title}</h3><p>{control.text}</p></article>)}</div>
         <StudioLink href="/contact">Discuss a project</StudioLink>
       </div>

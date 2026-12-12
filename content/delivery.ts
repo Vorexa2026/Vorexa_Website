@@ -1,41 +1,41 @@
 export const experience = [
   {
-    status: "INTERNAL PILOT",
-    title: "A working register for a property portfolio",
-    context: "Leases, tenant records, site issues and financial follow-ups had different owners and lived in different files.",
-    built: "A multi-site workspace that brings those registers together. Source references, dated records and gaps in coverage stay visible so an incomplete import isn’t read as a clean bill of health.",
+    status: "PROPERTY OPERATIONS",
+    title: "One view across sites",
+    context: "Leases, tenant records, inspections and financial follow-ups sit with different teams and in different files.",
+    built: "We use a multi-site workspace to bring those registers together, follow up open work and trace decisions back to the source. Missing information stays visible.",
   },
   {
-    status: "INTERNAL WORKFLOW IN USE",
-    title: "An AI briefing that follows the working day",
-    context: "A normal workday runs across email, calendars and shared files. The most urgent issue is rarely the latest message.",
-    built: "Scheduled, source-linked reviews surface what needs attention, who owns it and which facts still need checking. A person decides what to send, approve or change.",
+    status: "EXECUTIVE SUPPORT",
+    title: "From meetings to follow-through",
+    context: "A decision made in a meeting is easy to lose across notes, calendars and email.",
+    built: "Our scheduled AI briefings bring together meeting notes, shared files, calendars and correspondence. They surface decisions, owners, deadlines and the items that still need someone to verify them.",
   },
   {
-    status: "WORKBOOKS AND TRAINING MATERIALS",
-    title: "Tools built for two different marketing roles",
-    context: "Someone managing advertising inventory has different priorities from someone coordinating campaigns and events.",
-    built: "Separate workbooks for artwork expiries and supplier approvals, and for events, budgets and actions. Each came with starter prompts and a daily routine. The workbooks were delivered; adoption wasn’t measured.",
+    status: "BUDGETS & TEAM WORKFLOWS",
+    title: "Track spend and approvals",
+    context: "A team needs to see what’s planned, what’s committed and what’s still waiting for approval.",
+    built: "We’ve built and used role-specific workbooks for budgets, quotations, supplier approvals, artwork expiries and events. Each gives the team a daily view of decisions and deadlines.",
   },
   {
-    status: "INTERNAL CREATIVE PRACTICE",
-    title: "A repeatable workflow for digital releases",
-    context: "Producing content and confirming that it actually went live are separate jobs.",
-    built: "A repeatable process for reviewing visuals and words, adapting assets for different channels, and checking the release after publication. Creative direction and final approval stay with the owner.",
+    status: "CONTENT OPERATIONS",
+    title: "A release process you can repeat",
+    context: "Producing good content and confirming that it went live are separate jobs.",
+    built: "We use AI to help with briefs, assets and channel formats. People review the work against the brief and check what actually published.",
   },
 ];
 
 export const sponsorControls = [
   {
     title: "Scope and investment",
-    text: "Agree what is in and out, who sponsors the project, what can be reused, and where the spend goes. Take new requirements through a change decision before adding cost or time.",
+    text: "Agree what’s in scope, what can be reused and where the spend goes. Take changes through a sponsor decision before adding cost or time.",
   },
   {
     title: "Risks and dependencies",
-    text: "Keep a live view of milestones, vendor dependencies, data access and decisions that could stop delivery. Give each open item an owner and a due date.",
+    text: "Track milestones, suppliers, data access and decisions that could stop delivery. Each item gets a named owner and a due date.",
   },
   {
     title: "Acceptance and handover",
-    text: "Agree the test cases early. Test normal work and exceptions with the people who do it. Hand over permissions, operating notes, training and a named support owner.",
+    text: "Agree the test cases early and test exceptions with the people doing the work. Hand over permissions, training, a fallback plan and a named support owner.",
   },
 ];
