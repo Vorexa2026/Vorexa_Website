@@ -188,3 +188,28 @@
 .vx-portrait-frame{aspect-ratio:4/3}
 .vx-founder h2{font-size:clamp(34px,4.1vw,60px)}
 @media(max-width:770px){.vx-portrait-frame{aspect-ratio:auto}}
+
+/* Align the portrait frame with the founder heading and the end of the bio. */
+.vx-founder{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);row-gap:0}
+.vx-founder figure{align-self:stretch;display:block;position:relative}
+.vx-portrait-frame{height:100%;display:grid;aspect-ratio:auto;padding:clamp(8px,1vw,14px)}
+.vx-founder .vx-portrait-frame img{aspect-ratio:4/5;width:100%;height:100%;object-fit:contain;object-position:center;border-radius:10px}
+@media(min-width:771px){
+  .vx-founder figure{grid-column:1;grid-row:2/4;min-height:clamp(375px,45vw,560px)}
+  .vx-portrait-frame{position:absolute;inset:0}
+  .vx-founder-copy{display:contents}
+  .vx-founder-role{grid-column:2;grid-row:1;margin-bottom:10px}
+  .vx-founder #founder-name{grid-column:2;grid-row:2;margin-top:0}
+  .vx-founder-bio{grid-column:2;grid-row:3}
+}
+@media(max-width:770px){
+  .vx-founder{grid-template-columns:1fr;row-gap:26px}
+  .vx-founder figure{width:min(100%,520px);justify-self:center}
+  .vx-founder .vx-portrait-frame img{height:auto}
+}
+
+/* Give the homepage headline room between words without expanding the hero. */
+.studio-hero{min-height:clamp(500px,53vw,580px);padding-block:clamp(48px,6vw,68px)}
+.studio-hero h1{letter-spacing:-.027em;word-spacing:.055em;line-height:1.045;text-wrap:balance;margin:17px 0 21px}
+.studio-hero h1 span{white-space:nowrap}
+@media(max-width:770px){.studio-hero{min-height:0;padding-block:44px 48px;gap:30px}}

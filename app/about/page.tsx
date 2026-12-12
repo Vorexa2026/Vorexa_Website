@@ -14,16 +14,18 @@ export default function About() {
     <section className="vx-founder" aria-labelledby="founder-name">
       <figure>
         <div className="vx-portrait-frame">
-          <Image src="/brand/people/mornay-walters-wide.webp" alt="Mornay Walters on the Cape Town waterfront" width={1600} height={900} sizes="(max-width: 770px) 94vw, 56vw" />
+          <Image src="/brand/people/mornay-walters-portrait.webp" alt="Mornay Walters on the Cape Town waterfront" width={800} height={1000} sizes="(max-width: 570px) 90vw, (max-width: 770px) 520px, 42vw" />
         </div>
-        <figcaption>Mornay Walters · Founder, Cape Town</figcaption>
+        <figcaption className="sr-only">Mornay Walters · Founder, Cape Town</figcaption>
       </figure>
-      <div>
-        <p className="studio-kicker">FOUNDER / PROJECT DELIVERY</p>
+      <div className="vx-founder-copy">
+        <p className="studio-kicker vx-founder-role">FOUNDER / PROJECT DELIVERY</p>
         <h2 id="founder-name">Mornay Walters</h2>
+        <div className="vx-founder-bio">
         <p>I work in commercial property. My day can move from a lease negotiation to a budget review to a contractor trying to finish a job in a trading centre. I started building AI workflows so a decision made in a meeting could reach the person doing the work, and so a commitments register could show where a budget or deadline was at risk.</p>
         <p>I work the same way with a team learning AI: start with a real task, show what a useful answer looks like, and practise what to do when the information is incomplete. Sometimes the right build is a workbook and a good review routine. Sometimes it’s an integrated system.</p>
         <StudioLink href="/work">See examples from our work</StudioLink>
+        </div>
       </div>
     </section>
     <section className="studio-block studio-inline">
