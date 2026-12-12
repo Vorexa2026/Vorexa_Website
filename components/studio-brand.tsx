@@ -20,3 +20,7 @@ export function BrandMark({ className }: { className?: string }) {
 export function StudioBrand() {
   return <Link href="/" className="studio-brand" aria-label="Vorexa home"><BrandMark /><span>VOREXA<span className="studio-brand-dot">.</span></span></Link>;
 }
+
+export function StudioArrow() {
+  return <svg aria-hidden="true" className="studio-arrow" viewBox="0 0 16 16" fill="none"><path d="M4 12 12 4M4 4h8v8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg>;
+}

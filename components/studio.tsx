@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { StudioArrow } from "@/components/studio-brand";
 
 export const capabilities = [
   { title: "Site and facilities workflows", text: "Turn inspections, photos and contractor updates into assigned work with due dates and evidence of completion.", output: "Inspection and close-out register" },
@@ -13,7 +14,7 @@ export const phases = [
 ];
 
 export function StudioLink({ href, children, solid = false }: { href: string; children: React.ReactNode; solid?: boolean }) {
-  return <Link href={href} className={solid ? "studio-button" : "studio-text-link"}>{children} <span aria-hidden="true">↗</span></Link>;
+  return <Link href={href} className={solid ? "studio-button" : "studio-text-link"}>{children} <StudioArrow /></Link>;
 }
 
 export function WorkflowPanel() {
