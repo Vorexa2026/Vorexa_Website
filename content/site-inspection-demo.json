@@ -12,90 +12,119 @@
       "area": "Main entrance / Juniper & Finch",
       "title": "Spill on the floor",
       "owner": "Cleaning supervisor",
-      "due": "Now; recheck after lunch",
+      "due": "10:25; recheck at 13:30",
       "next": "Set out a wet-floor sign, mop the spill and recheck the area after lunch.",
       "evidence": "Area dry and recheck logged.",
-      "paragraph": 0
+      "paragraph": 0,
+      "assignee": "Nadia Miro",
+      "registerTime": "10:25 / 13:30"
     },
     {
       "id": "H02",
       "area": "Main entrance",
       "title": "Entrance mat curling at the corner",
       "owner": "Facilities lead",
-      "due": "Before afternoon rush",
+      "due": "12:30, before afternoon rush",
       "next": "Secure the mat and check that the edge lies flat.",
       "evidence": "Mat lies flat and no edge lifts.",
-      "paragraph": 0
+      "paragraph": 0,
+      "assignee": "Jules Cedar",
+      "registerTime": "12:30"
     },
     {
       "id": "H03",
       "area": "Copper Kite Café",
       "title": "Shopfront sign flickering; right-hand letters dark",
       "owner": "Property management",
-      "due": "Timing to confirm",
+      "due": "23 Sep 2026, 10:00 (proposed contact)",
       "next": "Ask the tenant for the signage contractor’s attendance time. Arrange access if attendance is before opening.",
       "evidence": "Attendance and access confirmed; check sign after repair.",
-      "paragraph": 1
+      "paragraph": 1,
+      "assignee": "Tessa Wren",
+      "registerTime": "23 Sep, 10:00*"
     },
     {
       "id": "H04",
       "area": "Service passage / Buttonbird Books",
       "title": "Crates in front of the fire exit",
       "owner": "Security supervisor",
-      "due": "Now; recheck before shift handover",
+      "due": "10:25; recheck at 14:45",
       "next": "Get the crates moved and check the exit is clear before handing over.",
       "evidence": "Clear exit verified and recorded at handover.",
-      "paragraph": 2
+      "paragraph": 2,
+      "assignee": "Imani Grove",
+      "registerTime": "10:25 / 14:45"
     },
     {
       "id": "H05",
       "area": "Customer pick-up bay",
       "title": "Delivery van in customer pick-up bay",
       "owner": "Security team",
-      "due": "Now",
+      "due": "10:25",
       "next": "Direct the driver to the loading area.",
       "evidence": "Pick-up bay cleared.",
-      "paragraph": 2
+      "paragraph": 2,
+      "assignee": "Imani Grove",
+      "registerTime": "10:25"
     },
     {
       "id": "H06",
       "area": "Accessible bathroom",
       "title": "Door latch sticking",
       "owner": "Maintenance technician",
-      "due": "Log today; repair time to confirm",
+      "due": "11:00 to log; repair time pending",
       "next": "Log the issue. After adjustment, test the latch from both sides.",
       "evidence": "Both sides tested; outcome logged.",
-      "paragraph": 3
+      "paragraph": 3,
+      "assignee": "Ruben Fern",
+      "registerTime": "11:00 log"
     },
     {
       "id": "H07",
       "area": "Basement stairs",
       "title": "A light near the stairs is out",
       "owner": "Facilities lead",
-      "due": "Timing to confirm",
+      "due": "14:00 (proposed fitting check)",
       "next": "Identify the fitting and pass its exact location to the electrician.",
       "evidence": "Correct fitting identified; working light verified after repair.",
-      "paragraph": 3
+      "paragraph": 3,
+      "assignee": "Jules Cedar",
+      "registerTime": "14:00*"
     },
     {
       "id": "H08",
       "area": "Paper Otter Studio",
       "title": "Water bill query outstanding",
       "owner": "Property management",
-      "due": "Before close of business",
+      "due": "17:00, close of business",
       "next": "Chase Accounts and update the tenant even if the investigation remains open.",
       "evidence": "Accounts response or interim tenant update recorded.",
-      "paragraph": 4
+      "paragraph": 4,
+      "assignee": "Tessa Wren",
+      "registerTime": "17:00"
     },
     {
       "id": "H09",
       "area": "Vacant shop",
       "title": "Contractor access for tomorrow morning not confirmed",
       "owner": "Property management",
-      "due": "Before Security finalises the access list",
+      "due": "15:30, before access-list cut-off",
       "next": "Check the contractor’s confirmation and follow up if it is still outstanding.",
       "evidence": "Attendance and access list entry confirmed.",
-      "paragraph": 4
+      "paragraph": 4,
+      "assignee": "Tessa Wren",
+      "registerTime": "15:30"
     }
-  ]
+  ],
+  "inspection": {
+    "property": "Bluefern Square Shopping Centre",
+    "notedBy": "Test User",
+    "date": "22 September 2026",
+    "walkTime": "10:15",
+    "recordTime": "10:24",
+    "reviewTime": "10:35",
+    "reviewedBy": "Leona Vale",
+    "timezone": "SAST (UTC+2)",
+    "revision": "02"
+  }
 }
