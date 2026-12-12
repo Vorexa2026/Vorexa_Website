@@ -1,0 +1,101 @@
+{
+  "notes": [
+    "Quick site walk, starting at the main entrance. There’s a spill just outside Juniper & Finch. Please ask the cleaners to put a wet-floor sign out, mop it up and check the area again after lunch. The entrance mat is also curling at the corner. Ask Facilities to secure it before the afternoon rush.",
+    "I’m passing Copper Kite Café now. Their shopfront sign is flickering, and the right-hand letters aren’t lighting up. Please ask the tenant when their signage contractor can attend. We’ll need to arrange access if they’re coming before opening.",
+    "At the service passage behind Buttonbird Books, there are empty crates in front of the fire exit. Security, please get those moved now, then check the exit is clear before handing over to the next shift. There’s also a delivery van in the customer pick-up bay. Please direct the driver to the loading area.",
+    "The accessible bathroom latch is sticking. Log that for maintenance today and ask the technician to check it from both sides once it’s adjusted. One of the lights near the basement stairs is out as well. Please note which fitting it is so the electrician goes to the right spot.",
+    "I’ve just walked past Paper Otter Studio. Reminder to chase Accounts on their water bill query before close of business and update the tenant, even if the investigation is still open. And before I leave, check whether the contractor has confirmed tomorrow morning’s access to the vacant shop. If not, follow up before Security finalises the access list."
+  ],
+  "findings": [
+    {
+      "id": "H01",
+      "area": "Main entrance / Juniper & Finch",
+      "title": "Spill on the floor",
+      "owner": "Cleaning supervisor",
+      "due": "Now; recheck after lunch",
+      "next": "Set out a wet-floor sign, mop the spill and recheck the area after lunch.",
+      "evidence": "Area dry and recheck logged.",
+      "paragraph": 0
+    },
+    {
+      "id": "H02",
+      "area": "Main entrance",
+      "title": "Entrance mat curling at the corner",
+      "owner": "Facilities lead",
+      "due": "Before afternoon rush",
+      "next": "Secure the mat and check that the edge lies flat.",
+      "evidence": "Mat lies flat and no edge lifts.",
+      "paragraph": 0
+    },
+    {
+      "id": "H03",
+      "area": "Copper Kite Café",
+      "title": "Shopfront sign flickering; right-hand letters dark",
+      "owner": "Property management",
+      "due": "Timing to confirm",
+      "next": "Ask the tenant for the signage contractor’s attendance time. Arrange access if attendance is before opening.",
+      "evidence": "Attendance and access confirmed; check sign after repair.",
+      "paragraph": 1
+    },
+    {
+      "id": "H04",
+      "area": "Service passage / Buttonbird Books",
+      "title": "Crates in front of the fire exit",
+      "owner": "Security supervisor",
+      "due": "Now; recheck before shift handover",
+      "next": "Get the crates moved and check the exit is clear before handing over.",
+      "evidence": "Clear exit verified and recorded at handover.",
+      "paragraph": 2
+    },
+    {
+      "id": "H05",
+      "area": "Customer pick-up bay",
+      "title": "Delivery van in customer pick-up bay",
+      "owner": "Security team",
+      "due": "Now",
+      "next": "Direct the driver to the loading area.",
+      "evidence": "Pick-up bay cleared.",
+      "paragraph": 2
+    },
+    {
+      "id": "H06",
+      "area": "Accessible bathroom",
+      "title": "Door latch sticking",
+      "owner": "Maintenance technician",
+      "due": "Log today; repair time to confirm",
+      "next": "Log the issue. After adjustment, test the latch from both sides.",
+      "evidence": "Both sides tested; outcome logged.",
+      "paragraph": 3
+    },
+    {
+      "id": "H07",
+      "area": "Basement stairs",
+      "title": "A light near the stairs is out",
+      "owner": "Facilities lead",
+      "due": "Timing to confirm",
+      "next": "Identify the fitting and pass its exact location to the electrician.",
+      "evidence": "Correct fitting identified; working light verified after repair.",
+      "paragraph": 3
+    },
+    {
+      "id": "H08",
+      "area": "Paper Otter Studio",
+      "title": "Water bill query outstanding",
+      "owner": "Property management",
+      "due": "Before close of business",
+      "next": "Chase Accounts and update the tenant even if the investigation remains open.",
+      "evidence": "Accounts response or interim tenant update recorded.",
+      "paragraph": 4
+    },
+    {
+      "id": "H09",
+      "area": "Vacant shop",
+      "title": "Contractor access for tomorrow morning not confirmed",
+      "owner": "Property management",
+      "due": "Before Security finalises the access list",
+      "next": "Check the contractor’s confirmation and follow up if it is still outstanding.",
+      "evidence": "Attendance and access list entry confirmed.",
+      "paragraph": 4
+    }
+  ]
+}

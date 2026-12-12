@@ -297,3 +297,4 @@
 .vx-report-secondary { color: #f4f8fc; background: transparent; border-color: #68819d; }
 .vx-report-card :focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
 @media (max-width: 770px) { .vx-report-grid { grid-template-columns: minmax(0, 1fr); } }
+.vx-report-buttons a.vx-report-action { display: inline-flex; align-items: center; color: #0b131e; text-decoration: none; }
