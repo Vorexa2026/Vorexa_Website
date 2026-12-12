@@ -7,7 +7,7 @@ export function GET() {
     "",
     "> AI project delivery studio in Cape Town, South Africa.",
     "",
-    "Vorexa scopes, designs and delivers AI-assisted workflows and internal software for property and operations teams. Its first engagement is a Workflow Blueprint for one workflow. Pilot results are not represented by the fictional example on the site.",
+    "Vorexa leads AI projects, builds internal tools and helps teams adopt them. The starting engagement is a Workflow Blueprint for a defined workflow. The Work page distinguishes internal examples from the fictional interactive lab.",
     "",
     "## Studio",
     `- What we build: ${SITE_URL}/capabilities`,

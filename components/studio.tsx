@@ -2,15 +2,16 @@ import Link from "next/link";
 import { StudioArrow } from "@/components/studio-brand";
 
 export const capabilities = [
-  { title: "Site and facilities workflows", text: "Turn inspections, photos and contractor updates into assigned work with due dates and evidence of completion.", output: "Inspection and close-out register" },
-  { title: "Reporting and reconciliation", text: "Bring approved records together for management review. Flag missing evidence and conflicting entries rather than guessing.", output: "Source-linked review pack" },
-  { title: "Project delivery and handovers", text: "Give project leads one place to see milestones, dependencies, sign-offs and what the incoming team still needs.", output: "Delivery and handover workspace" },
+  { title: "AI workflow design", text: "Work out where AI can help with a site note, document review or follow-up, and where a person still needs to check the evidence.", output: "Workflow map and a tested prototype" },
+  { title: "Internal tools and integrations", text: "Connect approved sources across email, calendars, files and registers. Where a system can’t be connected reliably, make the manual check explicit.", output: "Source-linked workspace and integration plan" },
+  { title: "Project delivery and handovers", text: "Lead the work through scope, dependencies, change decisions, trials and sign-off. Keep the sponsor clear on what is ready and what is still open.", output: "Delivery plan, acceptance evidence and handover pack" },
+  { title: "Team training and adoption", text: "Teach people on the tasks they already do. Build role-specific examples, reusable prompts and a review routine, including what to do when an answer is wrong or incomplete.", output: "Role-based workshop, playbook and practice exercises" },
 ];
 
 export const phases = [
-  { title: "Workflow Blueprint", text: "Map one workflow, its existing tools, who owns each decision and where things go wrong. Agree the acceptance tests and leave with a costed pilot recommendation." },
-  { title: "Test one pilot", text: "Build against agreed examples and run alongside the current process. Review exceptions with the people who do the work before adding any live writes." },
-  { title: "Roll out and hand over", text: "Lead delivery through sign-off, with a runbook, named owners, training and a clear route for support." },
+  { title: "Workflow Blueprint", text: "Map the work, its existing tools and the people who own decisions. Define the starting point, scope, acceptance criteria and a costed pilot recommendation." },
+  { title: "Pilot alongside the current process", text: "Test with agreed examples, including missing evidence, duplicates and cases that need sign-off. Measure what changes before enabling updates to live systems." },
+  { title: "Deliver and make it stick", text: "Phase the rollout around operating needs. Train people on their own tasks and hand over a runbook, named owners, a fallback plan and a support route." },
 ];
 
 export function StudioLink({ href, children, solid = false }: { href: string; children: React.ReactNode; solid?: boolean }) {

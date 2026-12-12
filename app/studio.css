@@ -138,3 +138,19 @@
 .studio-block h2,.studio-aside h2{font-size:clamp(32px,5vw,64px);font-weight:650}
 .studio-cards p,.studio-aside p,.studio-list p{font-size:16px}
 .vx-label{font-size:14px;font-weight:650}
+
+/* Studio evidence and founder. */
+.studio-hero .studio-cards,.studio-block .studio-cards{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.vx-founder{grid-template-columns:minmax(0,420px) minmax(0,1fr);align-items:start}
+.vx-founder figure{margin:0}
+.vx-founder figure img{max-width:none;max-height:none;object-fit:contain;display:block}
+.vx-founder figcaption{margin-block:10px;color:var(--vx-mist);font:500 12px/1.5 var(--studio-mono)}
+.vx-proof-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.vx-proof-grid article{min-width:0;background:var(--vx-panel);border:1px solid var(--vx-line);border-radius:15px;padding:clamp(18px,3vw,30px)}
+.vx-proof-grid article .studio-kicker{color:var(--vx-accent)}
+.vx-proof-grid h2{font:650 clamp(23px,3vw,32px)/1.18 var(--font-vorexa-display);letter-spacing:-.025em;margin-block:11px 15px}
+.vx-proof-grid article p:not(.studio-kicker){font-size:16px;line-height:1.55;margin-block:10px;color:var(--vx-mist)}
+.vx-proof-grid strong{color:var(--vx-ice)}
+.vx-lab-section{padding-top:48px}
+@media(max-width:770px){.vx-founder{grid-template-columns:1fr}.vx-founder figure{max-width:480px}}
+@media(max-width:550px){.vx-proof-grid{grid-template-columns:1fr}.vx-lab-section{padding-top:30px}}

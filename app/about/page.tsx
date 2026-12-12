@@ -1,13 +1,32 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { StudioIntro, StudioLink } from "@/components/studio";
-export const metadata: Metadata = { title:"The Studio", description:"Meet the founder of Vorexa, a Cape Town AI project delivery studio grounded in commercial property operations.", alternates:{canonical:"/about"} };
+
+export const metadata: Metadata = {
+  title: "The Studio",
+  description: "Meet Mornay Walters, founder of Vorexa. Commercial property operations experience behind practical AI projects, internal tools and team training.",
+  alternates: { canonical: "/about" },
+};
+
 export default function About() {
   return <div className="studio-surface"><div className="studio-wrap studio-screen">
-    <StudioIntro index="THE STUDIO / CAPE TOWN" title="Built by someone who runs the work." description="Vorexa grew out of commercial property operations, where projects, budgets and day-to-day decisions have to move while the business stays open."/>
-    <section className="vx-founder">
-      <Image src="/brand/people/mornay-walters.jpg" alt="Mornay Walters" width={430} height={540} sizes="(max-width:700px) 85vw, 32vw" />
-      <div><p className="studio-kicker">FOUNDER / PROJECT DELIVERY</p><h2>Mornay Walters</h2><p>I started Vorexa after seeing the same problem across handovers, contractor follow-ups and month-end reporting: important work was recorded, but the person making the next decision didn’t have the full picture.</p><p>I bring day-to-day experience with tenants, budgets, leasing and redevelopment into the scope of every build. That means looking at how people actually hand work over, how exceptions are resolved, and what a manager needs to see before signing it off.</p><StudioLink href="/approach">See how a project starts</StudioLink></div>
+    <StudioIntro index="THE STUDIO / CAPE TOWN" title="AI built from operating experience." description="Vorexa grew out of commercial property operations, where budgets, contractors, tenant commitments and live trading still have to be managed while a project is under way." />
+    <section className="vx-founder" aria-labelledby="founder-name">
+      <figure>
+        <Image src="/brand/people/mornay-walters-founder.webp" alt="Mornay Walters on the Cape Town waterfront" width={1160} height={900} sizes="(max-width: 770px) 90vw, 36vw" />
+        <figcaption>Mornay Walters · Founder, Cape Town</figcaption>
+      </figure>
+      <div>
+        <p className="studio-kicker">FOUNDER / PROJECT DELIVERY</p>
+        <h2 id="founder-name">Mornay Walters</h2>
+        <p>I work in commercial property. My day can move from a lease negotiation to a budget review to a contractor trying to finish a job in a trading centre. I started building AI workflows because I wanted decisions and follow-ups to survive that handover, without relying on one person’s inbox or memory.</p>
+        <p>I work the same way with a team learning AI: start with a real task, show what a useful answer looks like, and practise what to do when the information is incomplete. Sometimes the right build is a workbook and a good review routine. Sometimes it’s an integrated system.</p>
+        <StudioLink href="/work">See examples from our work</StudioLink>
+      </div>
+    </section>
+    <section className="studio-block studio-inline">
+      <p className="studio-kicker">WHAT I BRING</p>
+      <div><h2>I know what happens after approval.</h2><p className="studio-lead">I’ve worked on multi-site operations, budgets, lease and tenant negotiations, redevelopment in trading centres, and property handovers. That’s why Vorexa scopes projects around who needs to act, what they can approve, and what proves the job is finished.</p><StudioLink href="/approach">See how projects are managed</StudioLink></div>
     </section>
   </div></div>;
 }

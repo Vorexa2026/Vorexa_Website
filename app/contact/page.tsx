@@ -7,7 +7,7 @@ export const metadata: Metadata = { title: "Contact", alternates: { canonical: "
 
 export default function Page() {
   return <div className="studio-surface"><div className="studio-wrap studio-screen studio-contact">
-    <div><StudioIntro index="04 / CONTACT" title="Tell us about the work." description="Tell us what takes too long, where work gets stuck, and which tools your team uses today. We’ll start with the workflow." />
+    <div><StudioIntro index="04 / CONTACT" title="Tell us about the work." description="Tell us what needs to change, which teams are involved and what’s driving the timing. If you already have a brief, an indicative budget or a deadline, include it." />
       <div className="studio-contact-details"><p><a href={`mailto:${contactEmail}`}>{contactEmail}</a></p><p><a href={`tel:${contactPhoneHref}`}>{contactPhone}</a></p><p>Cape Town, South Africa</p></div>
     </div>
     <div className="studio-contact-form"><p className="studio-kicker">START A PROJECT</p><p>Please leave out lease documents, tenant records, credentials and other sensitive information.</p><ContactForm /></div>
