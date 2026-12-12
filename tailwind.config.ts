@@ -1,29 +1,29 @@
 import type { Config } from "tailwindcss";
 
-// Vorexa Brand Identity & Product System v2.1 — section 03 "Visual tokens".
+// Shared brand values are defined in app/globals.css.
 const config: Config = {
   content: ["./components/**/*.{ts,tsx}", "./app/**/*.{ts,tsx}"],
   theme: {
     extend: {
       colors: {
-        navy: "#0B1F44", // Deep Navy — corporate foundation and dark UI
-        midnight: "#071426", // Hero depth and premium backgrounds
-        panel: "#102B4F", // Panel Navy — cards and application surfaces
-        blue: "#007AFF", // Electric Blue — master digital action colour
-        cyan: "#00E5FF", // Signal highlight and Vorexa glow
+        navy: "var(--vx-panel)", // Deep Navy — corporate foundation and dark UI
+        midnight: "var(--vx-canvas)", // Hero depth and premium backgrounds
+        panel: "var(--vx-panel)", // Panel Navy — cards and application surfaces
+        blue: "var(--vx-blue)", // Electric Blue — master digital action colour
+        cyan: "var(--vx-accent)", // Signal highlight and Vorexa glow
         "atlas-bronze": "#B87333",
         "atlas-gold": "#E2A85B",
         "core-teal": "#0FAE9C",
         "core-mint": "#29E0CF",
-        charcoal: "#1A1D24",
-        offwhite: "#F7FAFC",
-        border: "#D0D5DD",
-        muted: "#667085",
-        coolgray: "#A7B5C8",
+        charcoal: "var(--vx-canvas)",
+        offwhite: "var(--vx-ice)",
+        border: "var(--vx-line)",
+        muted: "var(--vx-mist)",
+        coolgray: "var(--vx-mist)",
       },
       fontFamily: {
-        heading: ["var(--font-space-grotesk)", "system-ui", "sans-serif"],
-        body: ["var(--font-inter)", "system-ui", "-apple-system", "sans-serif"],
+        heading: ["var(--font-vorexa-display)", "system-ui", "sans-serif"],
+        body: ["var(--font-vorexa-body)", "system-ui", "-apple-system", "sans-serif"],
       },
       maxWidth: {
         content: "1280px",

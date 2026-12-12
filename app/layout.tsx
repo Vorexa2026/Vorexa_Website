@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "@fontsource-variable/manrope";
+import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/inter";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   description,
   icons: {
-    icon: "/brand/studio-mark.svg",
+    icon: "/brand/studio-v.png",
   },
   openGraph: {
     title,
@@ -60,7 +60,7 @@ export default function RootLayout({
                 "@type": "Organization",
                 name: "Vorexa",
                 url: SITE_URL,
-                logo: `${SITE_URL}/brand/studio-mark.svg`,
+                logo: `${SITE_URL}/brand/studio-v.png`,
               },
               {
                 "@type": "WebSite",
@@ -72,7 +72,7 @@ export default function RootLayout({
         />
         <a
           href="#main"
-          className="absolute left-[-9999px] top-0 z-[100] bg-navy px-5 py-3 text-[14px] font-semibold text-white focus:left-4 focus:top-4"
+          className="absolute left-[-9999px] top-0 z-[100] bg-navy px-5 py-3 text-[14px] font-semibold text-offwhite focus:left-4 focus:top-4"
         >
           Skip to content
         </a>

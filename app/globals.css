@@ -2,13 +2,33 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Brand palette from the Vorexa identity sheet. */
+:root {
+  color-scheme: dark;
+  --vx-canvas: #0b131e;
+  --vx-panel: #131f30;
+  --vx-blue: #1e78ff;
+  --vx-accent: #18d5ff;
+  --vx-teal: #00bfa5;
+  --vx-indigo: #143b82;
+  --vx-ice: #f4f8fc;
+  --vx-mist: #9fb0c7;
+  --vx-slate: #687b94;
+  --vx-line: #253750;
+  --font-vorexa-display: "Plus Jakarta Sans Variable", "Inter Variable", system-ui, sans-serif;
+  --font-vorexa-body: "Inter Variable", system-ui, sans-serif;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  background: #f7fafc;
-  color: #1a1d24;
+  background: var(--vx-canvas);
+  color: var(--vx-ice);
+  font-family: var(--font-vorexa-body);
+  font-size: 16px;
+  line-height: 1.5;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -26,6 +46,6 @@ body {
 }
 
 *:focus-visible {
-  outline: 2px solid #007aff;
+  outline: 2px solid var(--vx-accent);
   outline-offset: 3px;
 }

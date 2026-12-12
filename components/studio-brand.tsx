@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 export const studioNav = [
   { href: "/capabilities", label: "Capabilities" },
@@ -7,11 +8,7 @@ export const studioNav = [
   { href: "/contact", label: "Contact" },
 ];
 export function BrandMark({ className }: { className?: string }) {
-  return <svg viewBox="0 0 56 56" className={className} aria-hidden="true" fill="none">
-    <path d="M4 10h12l12 21-6 10L4 10Z" fill="#b9b2ff"/>
-    <path d="M20 42 38 10h13L32 44l-4 3-8-5Z" fill="#83ebff"/>
-    <path d="m35 38 7-11 10 16H38l-3-5Z" fill="#7567ff"/>
-  </svg>;
+  return <Image src="/brand/studio-v.png" alt="" width={38} height={38} className={className} unoptimized />;
 }
 export function StudioBrand() {
   return <Link href="/" className="studio-brand" aria-label="Vorexa home"><BrandMark /><span>VOREXA</span></Link>;
