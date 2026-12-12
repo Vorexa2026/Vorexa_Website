@@ -1,11 +1,17 @@
 import type { Metadata } from "next";
-import { StudioArrow } from "@/components/studio-brand";
-import { products } from "@/content/products";
-import { StudioIntro } from "@/components/studio";
-export const metadata: Metadata = { title: "Workspace sign-in", robots: { index: false, follow: true } };
-export default function Page() {
-  return <div className="studio-surface"><div className="studio-wrap studio-screen">
-    <StudioIntro index="WORKSPACE ACCESS" title="Open your workspace." description="For existing users. Sign in through the platform you use today." />
-    <div className="studio-entry-links">{products.map(p => <a className="studio-button" key={p.slug} href={p.url}>{p.name} <StudioArrow /></a>)}</div>
-  </div></div>;
+import { ClientSignIn } from "@/components/client-controls";
+import { StudioIntro, StudioLink } from "@/components/studio";
+import { clientAuthConfigured } from "@/lib/client-auth";
+
+export const metadata: Metadata = { title:"Client login", robots:{index:false,follow:false} };
+export const dynamic = "force-dynamic";
+export default function Page({searchParams}:{searchParams:{error?:string}}) {
+ const enabled=clientAuthConfigured();
+ return <div className="studio-surface"><div className="studio-wrap studio-screen">
+   <StudioIntro index="VOREXA / INVITED CLIENTS" title="Client login." description="Use the account authorised for your Vorexa engagement. There is no public account registration."/>
+   <div className="vx-auth-card">
+     {enabled && searchParams.error && <p role="alert">Sign-in was not completed. Check that you’re using the invited account or contact Vorexa for support.</p>}
+     {enabled?<ClientSignIn/>:<><p>Online sign-in is not enabled yet. If you need access for an existing engagement, contact Vorexa directly.</p><StudioLink href="/contact">Contact Vorexa</StudioLink></>}
+   </div>
+ </div></div>;
 }

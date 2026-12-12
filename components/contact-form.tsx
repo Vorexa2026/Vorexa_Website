@@ -7,9 +7,8 @@ import { ENQUIRY_TYPES } from "@/content/enquiries";
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 type Status = "idle" | "submitting" | "success" | "error";
 
-const inputClass =
-  "w-full rounded-card border border-white/20 bg-white/5 px-4 py-3 text-[16px] text-white placeholder:text-white/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue";
-const labelClass = "mb-2 block text-[14px] font-semibold text-white";
+const inputClass = "vx-input";
+const labelClass = "vx-label";
 
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -66,7 +65,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} noValidate className="flex flex-col gap-6">
+    <form onSubmit={handleSubmit} noValidate className="vx-form">
       <div>
         <label htmlFor="name" className={labelClass}>
           Name <span aria-hidden="true">*</span>
@@ -169,7 +168,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex min-h-[44px] w-fit items-center justify-center rounded-card bg-blue px-7 py-4 text-[18px] font-bold text-white transition-colors duration-200 hover:bg-cyan disabled:cursor-not-allowed disabled:opacity-60"
+        className="vx-submit"
       >
         {status === "submitting" ? "Sending…" : "Send"}
       </button>

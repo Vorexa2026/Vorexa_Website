@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "@fontsource-variable/space-grotesk";
+import "@fontsource-variable/manrope";
 import "@fontsource-variable/inter";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
@@ -50,7 +50,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className="overflow-x-hidden bg-offwhite font-body text-charcoal antialiased"
+        className="vx-body font-body antialiased"
       >
         <JsonLd
           data={{

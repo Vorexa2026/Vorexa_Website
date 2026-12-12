@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
-import { StudioIntro, StudioLink, WorkflowPanel } from "@/components/studio";
-export const metadata: Metadata = { title: "Selected work", alternates: { canonical: "/work" }, description: "An illustrative site operations workflow, from an inspection note to a verified close-out." };
+import DecisionLab from "@/components/decision-lab";
+import { StudioIntro, StudioLink } from "@/components/studio";
+export const metadata: Metadata = { title:"Work", alternates:{canonical:"/work"}, description:"Try an interactive, fictional example of a site inspection workflow, from field notes to verified close-out." };
 export default function Page() {
-  return <div className="studio-surface"><div className="studio-wrap studio-screen">
-    <StudioIntro index="02 / SELECTED WORK" title="From field evidence to a decision." description="An illustrative workflow for commercial property teams. It uses fictional data and does not represent client results." />
-    <div className="studio-work-grid"><WorkflowPanel /><div className="studio-aside"><h2>One issue, one record.</h2><p>Instead of hunting across photos, messages and spreadsheets, the team can track the issue, the owner, the due date and the evidence needed to close it.</p><h3>Where AI helps</h3><p>It can propose a structured entry from a note. Missing information stays flagged; a person confirms the owner and decides when the work is complete.</p><h3>What a pilot would measure</h3><p>Time to assign work, completeness of the close-out evidence and the corrections needed before an entry is accepted.</p></div></div>
-    <section className="studio-block studio-inline"><p className="studio-kicker">EXISTING PLATFORM</p><div><h2>Vorexa Atlas</h2><p className="studio-lead">Explore Vorexa’s commercial operations platform as a separate reference. Studio engagements are scoped around each team’s workflow.</p><StudioLink href="/technologies/atlas">View Atlas</StudioLink></div></section>
-  </div></div>;
+ return <div className="studio-surface"><div className="studio-wrap studio-screen">
+   <StudioIntro index="02 / WORKFLOW LAB" title="Try the work in motion." description="Walk through a fictional site issue. See the difference between what AI can draft, what a person must approve, and what counts as done."/>
+   <div className="studio-work-grid"><DecisionLab/><div className="studio-aside"><p className="studio-kicker">ILLUSTRATIVE PROJECT / 001</p><h2>Close the loop on site work.</h2><p>Inspections are easy to record. The hard part is knowing which issues are assigned, which are waiting, and whether a repair actually happened.</p><h3>What we would measure</h3><p>Time to assign a task, the corrections needed before an entry is accepted, and how often close-outs include evidence.</p><StudioLink href="/contact">Discuss a similar workflow</StudioLink></div></div>
+ </div></div>;
 }

@@ -1,7 +1,7 @@
 export const ENQUIRY_TYPES = [
   "Workflow Blueprint",
   "Project delivery",
-  "Product access",
+  "Client access support",
   "Partnership / Business",
   "Privacy / Data request",
   "Other",

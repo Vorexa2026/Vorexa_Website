@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/security" },
   title: "Security & Trust",
   description:
-    "Vorexa's verified security, hosting and privacy-by-design approach across the corporate website and production platforms.",
+    "How Vorexa handles website enquiries, customer access and security reports.",
 };
 
 export default function SecurityPage() {
@@ -16,9 +16,7 @@ export default function SecurityPage() {
       lastUpdated="September 2026"
       intro={
         <p>
-          This page describes controls that are actually in place today. Vorexa does not publish
-          unverified security, compliance or AI claims — where a control is not confirmed, it is
-          left off this page rather than implied.
+          How this website handles enquiries and telemetry, and where to report a security concern.
         </p>
       }
     >
@@ -51,9 +49,7 @@ export default function SecurityPage() {
 
         <LegalSection heading="Platform access model">
           <p>
-            Vorexa Atlas and Vorexa Core are private, access-controlled production platforms.
-            Neither offers open public account creation from this website — access is granted
-            directly by Vorexa.
+            Vorexa does not offer public account creation. Client access is granted individually. The public website does not publish links to private application portals.
           </p>
         </LegalSection>
 
