@@ -31,14 +31,14 @@ export const metadata: Metadata = {
   openGraph: {
     title,
     description,
-    images: ["/opengraph-image"],
+    images: [{ url: "/brand/vorexa-social-v1.jpg", width: 1200, height: 630, alt: "Vorexa logo" }],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title,
     description,
-    images: ["/opengraph-image"],
+    images: [{ url: "/brand/vorexa-social-v1.jpg", alt: "Vorexa logo" }],
   },
 };
 
