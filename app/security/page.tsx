@@ -49,7 +49,7 @@ export default function SecurityPage() {
 
         <LegalSection heading="Platform access model">
           <p>
-            Vorexa does not offer public account creation. Client access is granted individually. The public website does not publish links to private application portals.
+            Vorexa does not offer public account creation. When enabled, access is granted by invitation. The public website does not publish links to private application portals.
           </p>
         </LegalSection>
 
