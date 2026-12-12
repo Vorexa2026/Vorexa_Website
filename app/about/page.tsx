@@ -13,7 +13,9 @@ export default function About() {
     <StudioIntro index="THE STUDIO / CAPE TOWN" title="AI built from operating experience." description="Vorexa grew out of commercial property operations, where budgets, contractors, tenant commitments and live trading still have to be managed while a project is under way." />
     <section className="vx-founder" aria-labelledby="founder-name">
       <figure>
-        <Image src="/brand/people/mornay-walters-wide.webp" alt="Mornay Walters on the Cape Town waterfront" width={1600} height={900} sizes="(max-width: 770px) 94vw, 52vw" />
+        <div className="vx-portrait-frame">
+          <Image src="/brand/people/mornay-walters-wide.webp" alt="Mornay Walters on the Cape Town waterfront" width={1600} height={900} sizes="(max-width: 770px) 94vw, 56vw" />
+        </div>
         <figcaption>Mornay Walters · Founder, Cape Town</figcaption>
       </figure>
       <div>
