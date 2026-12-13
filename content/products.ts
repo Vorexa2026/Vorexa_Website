@@ -172,7 +172,7 @@ export const businessModel: { title: string; body: string }[] = [
 export const trustPoints: { title: string; body: string }[] = [
   {
     title: "South African company",
-    body: "Vorexa (Pty) Ltd is an independent, founder-operated technology company based in Cape Town, South Africa.",
+    body: "Vorexa (Pty) Ltd is an independent, founder-operated technology company based in Cape Town.",
   },
   {
     title: "Restrained access model",
@@ -217,7 +217,7 @@ export const legalLinks = [
 export const contactEmail = "info@vorexa.co.za";
 export const contactPhone = "021 180 4244";
 export const contactPhoneHref = "+27211804244";
-export const contactAddress = "Office Suites, Roslyn Street, Brackenfell, 7560";
+export const contactCity = "Cape Town";
 
 // Shared by app/technologies/[slug]/page.tsx and its opengraph-image.tsx —
 // both need the same static params, and Next doesn't infer one from the other.

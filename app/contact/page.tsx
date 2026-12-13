@@ -21,7 +21,7 @@ export default function Page() {
         <p><a href={`mailto:${contactEmail}`}>{contactEmail}</a></p>
         <p><a href={`tel:${contactPhoneHref}`}>{contactPhone}</a></p>
         <p><a href="tel:+27798497459">079 849 7459</a></p>
-        <p>Cape Town, South Africa</p>
+        <p>Cape Town</p>
       </div>
     </div>
     <div className="studio-contact-form">
