@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage, LegalSection, legalLinkClass } from "@/components/legal-page";
-import { contactAddress, contactEmail, contactPhone, contactPhoneHref } from "@/content/products";
+import { contactCity, contactEmail, contactPhone, contactPhoneHref } from "@/content/products";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal-notice" },
@@ -35,7 +35,7 @@ export default function LegalNoticePage() {
         <Row label="Company">Vorexa (Pty) Ltd</Row>
         <Row label="Legal status">Private company, registered and operating in South Africa</Row>
         <Row label="Founder">Mornay Walters</Row>
-        <Row label="Registered address">{contactAddress}</Row>
+        <Row label="Location">{contactCity}</Row>
         <Row label="Country">South Africa</Row>
         <Row label="Email">
           <a href={`mailto:${contactEmail}`} className={legalLinkClass}>

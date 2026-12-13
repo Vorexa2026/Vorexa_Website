@@ -5,7 +5,7 @@ export function GET() {
   const body = [
     "# Vorexa",
     "",
-    "> AI project delivery studio in Cape Town, South Africa.",
+    "> AI project delivery studio in Cape Town.",
     "",
     "Vorexa leads AI projects, builds internal tools and helps teams adopt them. The starting engagement is a Workflow Blueprint for a defined workflow. The Work page describes internal workflows in use. The interactive lab uses fictional data.",
     "",

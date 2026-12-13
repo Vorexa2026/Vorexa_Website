@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { LegalPage, LegalSection, legalLinkClass } from "@/components/legal-page";
-import { contactAddress, contactEmail } from "@/content/products";
+import { contactCity, contactEmail } from "@/content/products";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/privacy" },
@@ -92,7 +92,7 @@ const sections: { heading: string; body: React.ReactNode }[] = [
           </a>
           .
         </p>
-        <p className="mt-3">Vorexa (Pty) Ltd, {contactAddress}.</p>
+        <p className="mt-3">Vorexa (Pty) Ltd, {contactCity}.</p>
       </>
     ),
   },

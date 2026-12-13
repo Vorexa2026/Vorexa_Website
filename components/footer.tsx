@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="studio-footer">
       <div className="studio-wrap">
         <div className="studio-footer-top">
-          <div><StudioBrand /><p>AI project delivery studio<br/>Cape Town, South Africa</p></div>
+          <div><StudioBrand /><p>AI project delivery studio<br/>Cape Town</p></div>
           <nav aria-label="Studio">{studioNav.map(item => <Link key={item.href} href={item.href}>{item.label}</Link>)}</nav>
           <nav aria-label="Company">
             <Link href="/about">About Vorexa</Link><Link href="/security">Security & trust</Link>
