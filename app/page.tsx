@@ -49,6 +49,7 @@ export default function Home() {
         <h2 id="featured-case">From site issue to signed-off action.</h2>
         <p className="studio-lead">See how a multi-site operations workflow turns a field note into a reviewable action. An owner is confirmed before work proceeds, and the item stays open until someone checks the evidence.</p>
         <StudioLink href="/work#multi-site-workflow">See the case and screenshots</StudioLink>
+        <StudioLink href="/work#selected-builds">Explore four working Vorexa apps</StudioLink>
       </div>
       <div className="vx-case-feature-meta">
         <p><strong>For</strong> Property, facilities and operations teams</p>
