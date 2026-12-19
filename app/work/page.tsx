@@ -11,9 +11,29 @@ export const metadata: Metadata = {
   description: "See Vorexa’s internal builds and practical workflow examples, from property operations to team enablement and creative delivery.",
 };
 
+const selectedBuilds = [
+  { name: "Vorexa Site", area: "Site operations", detail: "Log inspections, incidents and contractor activity, then track open actions through to close-out." },
+  { name: "Vorexa PM", area: "Property management", detail: "Bring property, unit, tenant and lease records together so key portfolio information is easier to find and maintain." },
+  { name: "Vorexa Budget", area: "Financial planning", detail: "Separate actual spending from upcoming bills, and track cash flow, commitments and debt in one place." },
+  { name: "Vorexa Contacts", area: "Contact management", detail: "Find the right contact by name or group, call or open WhatsApp from the directory, and export the records when needed." },
+];
+
 export default function Page() {
   return <div className="studio-surface"><div className="studio-wrap studio-screen">
     <StudioIntro index="WORK" title="The systems behind the work." description="We use these workflows in our own work, from meeting follow-through and budget tracking to site operations and content delivery." />
+    <section id="selected-builds" className="vx-case-study" aria-labelledby="selected-builds-title">
+      <p className="studio-kicker">SELECTED BUILDS / PRIVATE TOOLS</p>
+      <h2 id="selected-builds-title">Four working Vorexa applications.</h2>
+      <p className="studio-lead">These tools handle specific workflows, from logging a site issue to finding the right person to call. They are working applications with private access, not public sign-up products.</p>
+      <div className="vx-case-records">
+        {selectedBuilds.map((build) => <div key={build.name}>
+          <p className="studio-kicker">{build.area}</p>
+          <h3>{build.name}</h3>
+          <p>{build.detail}</p>
+        </div>)}
+      </div>
+      <StudioLink href="/contact">Discuss a similar build</StudioLink>
+    </section>
     <section id="multi-site-workflow" className="vx-case-study" aria-labelledby="multi-site-title">
       <p className="studio-kicker">FEATURED WORK / INTERNAL MULTI-SITE OPERATIONS</p>
       <h2 id="multi-site-title">From site issue to signed-off action.</h2>
