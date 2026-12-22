@@ -3,12 +3,14 @@ import "@fontsource-variable/plus-jakarta-sans";
 import "@fontsource-variable/inter";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import Header from "@/components/header";
-import Footer from "@/components/footer";
 import JsonLd from "@/components/json-ld";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 import "./studio.css";
+import "./launch.css";
+import "./launch.css";
+import "./launch.css";
+import "./launch.css";
 
 const title = "Vorexa | AI project delivery studio";
 const description =
@@ -48,7 +50,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en-ZA">
       <body
         className="vx-body font-body antialiased"
       >
@@ -70,15 +72,7 @@ export default function RootLayout({
             ],
           }}
         />
-        <a
-          href="#main"
-          className="absolute left-[-9999px] top-0 z-[100] bg-navy px-5 py-3 text-[14px] font-semibold text-offwhite focus:left-4 focus:top-4"
-        >
-          Skip to content
-        </a>
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
+        {children}
         <Analytics />
         <SpeedInsights />
       </body>
